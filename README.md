@@ -11,7 +11,7 @@
 ## 1. Basic Programming Questions
 
 - [✓] 1. Find the largest of three numbers.
-- [] 2. Find the smallest of three numbers.
+- [✓] 2. Find the smallest of three numbers.
 - [ ] 3. Check whether a number is even or odd.
 - [ ] 4. Check whether a number is positive, negative, or zero.
 - [ ] 5. Swap two numbers.
